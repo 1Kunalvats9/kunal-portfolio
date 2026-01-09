@@ -78,17 +78,26 @@ const Projects = () => {
                     type="Web Application"
                     description="A comprehensive platform for the ICPC Bootcamp, facilitating registration and information dissemination for global learners."
                     tech={["React", "Tailwind CSS", "Vite"]}
-                    link="#"
+                    link=""
                     dataProject="go-for-gold"
                 />
 
                 <ProjectCard
                     title="Dory"
-                    type="Chrome Extension"
+                    type="Backend Server and Mobile App"
                     description="An AI-powered Chrome extension designed to summarize documentation and enhance developer productivity."
                     tech={["JavaScript", "Chrome API", "AI Integration"]}
-                    link="#"
+                    link="https://github.com/1Kunalvats9/dory-backend"
                     dataProject="dory"
+                />
+
+                <ProjectCard
+                    title="Movie Recommendation System"
+                    type="ML + Mobile App"
+                    description="Developed a Netflix-style recommendation system using Python ML, vectorization, and cosine similarity to generate personalized movie suggestions, exposing the model via FastAPI and integrating it into a SwiftUI-based mobile application."
+                    tech={["Python", "Machine Learning", "FastAPI", "SwiftUI"]}
+                    link="https://github.com/1Kunalvats9/movie_recommendation_server"
+                    dataProject="movie-rec"
                 />
 
                 <ProjectCard
@@ -96,7 +105,7 @@ const Projects = () => {
                     type="Personal"
                     description="A 3D interactive portfolio showcasing skills and projects with immersive scroll animations."
                     tech={["Next.js", "Three.js", "GSAP", "Tailwind"]}
-                    link="#"
+                    link="https://github.com/1Kunalvats9/kunal-portfolio"
                     dataProject="portfolio"
                 />
             </div>
